@@ -1,0 +1,8 @@
+requests
+langchain
+langchain-openai
+playwright
+fastapi
+uvicorn
+python-dotenv
+Pillow
